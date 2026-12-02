@@ -2,7 +2,9 @@
 
 ## Reading it
 
-Open `classes-and-objects.pdf`.
+Open `classes-and-objects.pdf`. (Paths in the document have minor typos,
+they should read `languages-ng/src/OBJ/python/spec.plcc` and
+`languages-ng/src/OBJ/grammer.plcc`.)
 
 The handout runs two lessons from `demo-obj` and quotes the OBJ
 implementation in `.../languages-ng/src/OBJ`. To follow along, run the lessons as
