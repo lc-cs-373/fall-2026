@@ -58,3 +58,11 @@ Score | Percent | Roughly
 7 / 9 |  77.8%  | C+
 6 / 9 |  66.7%  | D+
 5 / 9 |  55.6%  | F
+
+## Last assignment
+
+The final assignment is graded for completeness *by design*, and it works the
+opposite way: **Correctness is given full credit**, not zero. Nothing is being
+withheld from you. In place of individual feedback, solutions are released
+before the review session for the final exam, so you can check your own work
+while you study.
